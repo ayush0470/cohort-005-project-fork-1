@@ -3,10 +3,10 @@ import type { NotificationItem } from "./types";
 export const INITIAL_MOCK_NOTIFICATIONS: NotificationItem[] = [
   {
     id: "notif-1",
-    title: "Alex Rivera replied to your comment in Async React & Server Actions",
+    title: "Alex Rivera replied to your comment in Introduction to TypeScript",
     summary:
       "Great explanation! Could you clarify if the abort signal cancels ongoing mutations or just fetch requests?",
-    targetUrl: "/courses/web-fundamentals",
+    targetUrl: "/courses/introduction-to-typescript/lessons/1",
     entityType: "comment",
     entityId: "101",
     actor: {
@@ -69,10 +69,10 @@ export const INITIAL_MOCK_NOTIFICATIONS: NotificationItem[] = [
 
 const REALTIME_MOCK_POOL = [
   {
-    title: "David Miller replied to your comment in Modern TypeScript",
+    title: "David Miller replied to your comment in Introduction to TypeScript",
     summary:
       "That generic constraint syntax solved my issue completely, thanks a lot!",
-    targetUrl: "/courses/advanced-typescript",
+    targetUrl: "/courses/introduction-to-typescript/lessons/1",
     entityType: "comment" as const,
     actorName: "David Miller",
   },
