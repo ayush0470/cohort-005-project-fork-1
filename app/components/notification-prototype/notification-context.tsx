@@ -1,7 +1,7 @@
-import React, { createContext, useContext, useState, useCallback, useMemo } from "react";
+import { createContext, useContext, useState, useCallback, useMemo } from "react";
+import type { ReactNode } from "react";
 import { useNavigate } from "react-router";
 import { toast } from "sonner";
-import { Bell, Sparkles } from "lucide-react";
 import type { NotificationItem, PrototypeVariant } from "./types";
 import { INITIAL_MOCK_NOTIFICATIONS, generateRealtimeMockNotification } from "./mock-data";
 
@@ -26,7 +26,7 @@ export function NotificationProvider({
   children,
   activeVariant,
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   activeVariant: PrototypeVariant;
 }) {
   const [notifications, setNotifications] = useState<NotificationItem[]>(INITIAL_MOCK_NOTIFICATIONS);

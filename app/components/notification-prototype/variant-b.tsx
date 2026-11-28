@@ -4,7 +4,6 @@ import {
   Bell,
   Check,
   CheckCheck,
-  SlidersHorizontal,
   ArrowUpRight,
   Inbox,
   X,

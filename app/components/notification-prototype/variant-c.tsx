@@ -8,7 +8,6 @@ import {
   X,
   Sparkles,
   ArrowRight,
-  Filter,
 } from "lucide-react";
 import { cn } from "~/lib/utils";
 import { useNotificationPrototype } from "./notification-context";
